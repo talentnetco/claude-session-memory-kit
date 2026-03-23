@@ -23,7 +23,7 @@ Line budgets keep files focused. When a file exceeds its budget, older entries a
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/jl2mg/claude-session-memory-kit.git
+git clone https://github.com/talentnetco/claude-session-memory-kit.git
 cd claude-session-memory-kit
 ./install.sh /path/to/your/project
 ```
